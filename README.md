@@ -29,7 +29,7 @@ de lógica, modularização e tratamento de erros.
 - [x] Suspense.
 - [x] Error Boundaries.
 - [x] Modal reutilizável com Portals.
-- [ ] Controle de foco com Refs e ForwardRef.
+- [x] Controle de foco com Refs e ForwardRef.
 - [ ] Custom Hook useFetch.
 - [ ] Integração com API externa.
 - [ ] Tratamento de loading e erros.

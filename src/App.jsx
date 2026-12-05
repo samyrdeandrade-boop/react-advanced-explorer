@@ -1,7 +1,8 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useRef } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navigation from "./components/Navigation";
 import ErrorBoundary from "./errors/ErrorBoundary";
+import FocusedInput from "./components/FocusedInput";
 import "./App.css";
 
 const Dashboard = lazy(() => import("./components/Dashboard"));
@@ -9,7 +10,12 @@ const Reports = lazy(() => import("./components/Reports"));
 const Settings = lazy(() => import("./components/Settings"));
 
 function App() {
-    return (
+    const inputRef = useRef(null);
+
+    function handleFocus() {
+        inputRef.current.focus();
+    }
+        return (
         <BrowserRouter>
             <header>
                 <h1>React Advanced Explorer</h1>
@@ -17,6 +23,15 @@ function App() {
             </header>
 
             <main>
+              <section className="focus-demo">
+                <h2>Controle de foco</h2>
+
+                <FocusedInput ref={inputRef} />
+
+                <button onClick={handleFocus}>
+                    Focar campo
+                </button>
+              </section>
                 <Suspense fallback={<p>Carregando página...</p>}>
                     <Routes>
                         <Route
