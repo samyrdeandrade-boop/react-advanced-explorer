@@ -30,9 +30,9 @@ de lógica, modularização e tratamento de erros.
 - [x] Error Boundaries.
 - [x] Modal reutilizável com Portals.
 - [x] Controle de foco com Refs e ForwardRef.
-- [ ] Custom Hook useFetch.
-- [ ] Integração com API externa.
-- [ ] Tratamento de loading e erros.
+- [x] Custom Hook useFetch.
+- [x] Integração com API externa.
+- [x] Tratamento de loading e erros.
 - [ ] Interface responsiva.
 
 ## Como executar

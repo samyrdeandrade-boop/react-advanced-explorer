@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Modal from "./Modal";
+import UserList from "./UserList";
 
 function Reports() {
     const [isModalOpen, setIsModalOpen] = useState(false);
@@ -25,6 +26,7 @@ function Reports() {
                     recebidos da API.
                 </p>
             </Modal>
+            <UserList />
         </section>
     );
 }
