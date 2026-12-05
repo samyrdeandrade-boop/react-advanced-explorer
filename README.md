@@ -1,0 +1,59 @@
+# React Advanced Explorer
+
+## Descrição
+
+Aplicação modular desenvolvida como atividade prática
+do curso Full Stack Web Development da Master D.
+
+O projeto tem como objetivo explorar funcionalidades
+avançadas do React, com foco em desempenho, reutilização
+de lógica, modularização e tratamento de erros.
+
+## Tecnologias
+
+- React
+- JavaScript
+- JSX
+- HTML5
+- CSS3
+- Vite
+- ESLint
+- Git e GitHub
+
+## Funcionalidades previstas
+
+- [ ] Navegação entre Dashboard, Reports e Settings.
+- [ ] Code Splitting.
+- [ ] Lazy Loading com React.lazy.
+- [ ] Suspense.
+- [ ] Error Boundaries.
+- [ ] Modal reutilizável com Portals.
+- [ ] Controle de foco com Refs e ForwardRef.
+- [ ] Custom Hook useFetch.
+- [ ] Integração com API externa.
+- [ ] Tratamento de loading e erros.
+- [ ] Interface responsiva.
+
+## Como executar
+
+Instalar as dependências:
+
+```bash
+npm install
+```
+
+Iniciar a aplicação:
+
+```bash
+npm run dev
+```
+
+## Autor
+
+Samyr de Andrade Benício da Silva
+
+Estudante de Full Stack Web Development - Master D
+
+## Estado do projeto
+
+Em desenvolvimento.
