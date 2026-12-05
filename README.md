@@ -12,6 +12,7 @@ de lógica, modularização e tratamento de erros.
 ## Tecnologias
 
 - React
+- React Router
 - JavaScript
 - JSX
 - HTML5
@@ -22,10 +23,10 @@ de lógica, modularização e tratamento de erros.
 
 ## Funcionalidades previstas
 
-- [ ] Navegação entre Dashboard, Reports e Settings.
-- [ ] Code Splitting.
-- [ ] Lazy Loading com React.lazy.
-- [ ] Suspense.
+- [x] Navegação entre Dashboard, Reports e Settings.
+- [x] Code Splitting.
+- [x] Lazy Loading com React.lazy.
+- [x] Suspense.
 - [ ] Error Boundaries.
 - [ ] Modal reutilizável com Portals.
 - [ ] Controle de foco com Refs e ForwardRef.
