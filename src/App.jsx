@@ -1,6 +1,7 @@
 import { lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navigation from "./components/Navigation";
+import ErrorBoundary from "./errors/ErrorBoundary";
 import "./App.css";
 
 const Dashboard = lazy(() => import("./components/Dashboard"));
@@ -18,9 +19,32 @@ function App() {
             <main>
                 <Suspense fallback={<p>Carregando página...</p>}>
                     <Routes>
-                        <Route path="/" element={<Dashboard />} />
-                        <Route path="/reports" element={<Reports />} />
-                        <Route path="/settings" element={<Settings />} />
+                        <Route
+                            path="/"
+                            element={
+                                <ErrorBoundary key="dashboard">
+                                    <Dashboard />
+                                </ErrorBoundary>
+                            }
+                        />
+
+                        <Route
+                            path="/reports"
+                            element={
+                                <ErrorBoundary key="reports">
+                                    <Reports />
+                                </ErrorBoundary>
+                            }
+                        />
+
+                        <Route
+                            path="/settings"
+                            element={
+                                <ErrorBoundary key="settings">
+                                    <Settings />
+                                </ErrorBoundary>
+                            }
+                        />
                     </Routes>
                 </Suspense>
             </main>
