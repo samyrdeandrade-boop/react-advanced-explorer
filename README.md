@@ -28,7 +28,7 @@ de lógica, modularização e tratamento de erros.
 - [x] Lazy Loading com React.lazy.
 - [x] Suspense.
 - [x] Error Boundaries.
-- [ ] Modal reutilizável com Portals.
+- [x] Modal reutilizável com Portals.
 - [ ] Controle de foco com Refs e ForwardRef.
 - [ ] Custom Hook useFetch.
 - [ ] Integração com API externa.
