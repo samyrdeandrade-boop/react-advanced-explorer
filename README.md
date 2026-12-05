@@ -33,7 +33,7 @@ de lógica, modularização e tratamento de erros.
 - [x] Custom Hook useFetch.
 - [x] Integração com API externa.
 - [x] Tratamento de loading e erros.
-- [ ] Interface responsiva.
+- [x] Interface responsiva.
 
 ## Como executar
 

@@ -1,24 +1,253 @@
+/* HEADER */
+
+header {
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 28px 5%;
+}
+
+header h1 {
+    color: var(--primary);
+    margin: 0 0 24px;
+    font-size: clamp(24px, 4vw, 36px);
+}
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.navigation a {
+    padding: 12px 22px;
+    border-radius: 8px;
+    color: var(--text-secondary);
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.navigation a:hover {
+    background-color: var(--border);
+    color: var(--text);
+}
+
+.navigation a.active {
+    background-color: var(--primary);
+    color: var(--background);
+}
+
+/* MAIN */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 32px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+main > section {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* BUTTONS */
+
+button {
+    background-color: var(--primary);
+    color: var(--background);
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background-color: #eab308;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+}
+
+/* FOCUSED INPUT */
+
+.focus-demo input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 16px;
+    margin-right: 12px;
+    margin-bottom: 12px;
+    background-color: var(--background);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.focus-demo input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px #facc1526;
+}
+
+/* USER LIST */
+
+.user-list {
+    margin-top: 32px;
+}
+
+.user-list ul {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 260px), 1fr)
+    );
+    gap: 16px;
+    padding: 0;
+    list-style: none;
+}
+
+.user-list li {
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--primary);
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.2s ease;
+    overflow-wrap: anywhere;
+}
+
+.user-list li:hover {
+    border-color: var(--primary);
+    transform: translateY(-3px);
+}
+
+.user-list h3 {
+    color: var(--primary);
+    margin: 0 0 12px;
+}
+
+.user-list p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* MODAL */
+
 .modal-overlay {
     position: fixed;
     inset: 0;
-    background-color: rgba(0, 0, 0, 0.6);
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(5px);
     display: flex;
     justify-content: center;
     align-items: center;
     z-index: 1000;
+    padding: 20px;
 }
 
 .modal-content {
-    background-color: white;
-    color: #222;
-    padding: 30px;
-    border-radius: 12px;
-    width: 90%;
+    background-color: var(--surface);
+    color: var(--text);
+    padding: 32px;
+    border: 1px solid var(--primary);
+    border-radius: 16px;
+    width: 100%;
     max-width: 450px;
-    box-sizing: border-box;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px #00000066;
+}
+
+.modal-content h2 {
+    color: var(--primary);
 }
 
 .modal-content button {
-    margin-top: 15px;
-    cursor: pointer;
+    margin-top: 16px;
+    width: 100%;
+}
+
+/* ERROR HANDLING */
+
+.error-boundary {
+    border-left: 4px solid var(--danger);
+}
+
+.error-boundary h2,
+.error-message {
+    color: var(--danger);
+}
+
+.error-message {
+    background-color: #ef444414;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    header {
+        padding: 24px 5%;
+    }
+
+    .navigation {
+        gap: 6px;
+    }
+
+    .navigation a {
+        flex: 1;
+        text-align: center;
+        padding: 10px;
+    }
+
+    main {
+        margin: 20px auto;
+    }
+
+    main > section {
+        padding: 20px;
+    }
+
+    .focus-demo input {
+        max-width: none;
+        margin-right: 0;
+    }
+
+    .focus-demo button {
+        width: 100%;
+    }
+
+    .modal-content {
+        padding: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
 }
